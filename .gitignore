@@ -1,0 +1,22 @@
+# Secretos y configuración local (NUNCA subir al repositorio)
+config/config.php
+.env
+CREDENCIALES.md
+
+# Base de datos y respaldos (se importan a mano en el hosting)
+*.sql
+*.sqlite
+database_backups/
+
+# Archivos generados en el servidor
+uploads/*
+!uploads/.gitkeep
+*.log
+error_log
+
+# Sistema y editores
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
